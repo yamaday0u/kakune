@@ -34,10 +34,10 @@ jobs:
         id: claude
         uses: anthropics/claude-code-action@v1
         with:
-          # factory と同じ WIF（OIDC）で認証する。ID は秘密情報ではない
-          anthropic_federation_rule_id: fdrl_01EWV5NByrqQpjEAtM8KKpwy
+          anthropic_federation_rule_id: fdrl_01RZUPJZi1XNXondcbWY1uTc
           anthropic_organization_id: c4b2b655-d805-44c3-87cb-e2bc94e59a9e
-          anthropic_service_account_id: svac_012cUprCGpg6U1ma9e9QZK7m
+          anthropic_service_account_id: svac_01JpiL1Qz9KZ2bzkNEK3Afo8
+          anthropic_workspace_id: wrkspc_01L2hEwgF5SVnxkCBaUMGaPj
           base_branch: develop
 
           # Optional: Customize the trigger phrase (default: @claude)
