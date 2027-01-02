@@ -34,7 +34,10 @@ jobs:
         id: claude
         uses: anthropics/claude-code-action@v1
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_federation_rule_id: fdrl_01RZUPJZi1XNXondcbWY1uTc
+          anthropic_organization_id: c4b2b655-d805-44c3-87cb-e2bc94e59a9e
+          anthropic_service_account_id: svac_01JpiL1Qz9KZ2bzkNEK3Afo8
+          anthropic_workspace_id: wrkspc_01L2hEwgF5SVnxkCBaUMGaPj
           base_branch: develop
 
           # Optional: Customize the trigger phrase (default: @claude)
